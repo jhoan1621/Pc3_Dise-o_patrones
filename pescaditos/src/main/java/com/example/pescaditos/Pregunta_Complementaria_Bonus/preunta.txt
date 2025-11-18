@@ -1,0 +1,5 @@
+En mi proyecto hay:
+El Controller, que recibe las peticiones.
+El Service, que hace la lógica.
+El Repository, que maneja los datos.
+Estos patrones se relacionan con las capas que usa Spring Boot para organizar mi proyecto
